@@ -16,5 +16,6 @@ public class Iva{
         produc3 = scanner.nextDouble();
         respuesta = (produc1 + produc2 + produc3) * IVA;
         precio_final = produc1 + produc2 + produc3 + respuesta;
+        System.out.println("El precio fnal es:" + precio_final);
     }
 }
